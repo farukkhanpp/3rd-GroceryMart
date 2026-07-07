@@ -1,0 +1,1 @@
+export const CATEGORIES = ["All Item", "Dairy", "Bakery", "Eggs", "Grains", "Vegetables", "Fruits", "Beverages", "Oils"];

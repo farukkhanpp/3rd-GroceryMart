@@ -1,0 +1,1 @@
+export const SORTS = ["Default", "Price: Low to High", "Price: High to Low", "Name A-Z"];
